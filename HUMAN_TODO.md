@@ -4,6 +4,14 @@ Items only Chris can close. Agents may add items and tick one off **only** when
 completion is directly verified; never infer an approval, a decision, or a
 subjective confirmation.
 
+## Owner inbox
+
+Generated from the agent-hq decision inbox, the only source for these items. Answer in the estate cockpit or in chat; agents regenerate the list with `py -3 scripts/decisions.py render --write <this file> --repo <id>` in agent-hq, never by hand.
+
+<!-- owner-inbox:begin (generated from agent-hq decisions; do not edit) -->
+No open owner decisions in the agent-hq inbox for this repository.
+<!-- owner-inbox:end -->
+
 ## Decisions
 
 - [ ] **Confirm the local `sensitive_data` posture.** The estate registry recommends the
